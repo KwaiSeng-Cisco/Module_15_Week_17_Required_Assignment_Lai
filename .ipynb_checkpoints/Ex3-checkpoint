@@ -1,0 +1,41 @@
+a) Load and preprocess the Reuters dataset using keras.datasets.reuters
+
+b) Apply padding to ensure all input sequences are of the same length
+
+c) One-hot encode the target labels for multi-class classification
+
+d) Build an LSTM-based model using Keras; train, validate, and evaluate the model on unseen test data.
+
+This hands-on exercise will help you understand:
+
+How to prepare sequence data for text classification
+
+How to use Embedding and LSTM layers in Keras
+
+How to implement and train an LSTM model for multi-class text classification
+
+How to evaluate deep learning models using accuracy
+
+Model Requirements:
+
+Use a Sequential() model in Keras.
+
+The first layer should be an Embedding layer with:
+
+input_dim = 10000 (vocabulary size)
+
+output_dim = 128 (embedding dimensions)
+
+input_length = 200 (length of each padded sequence)
+
+Add one LSTM layer with 64 units.
+
+Add a Dense output layer with activation='softmax' for 46 output classes.
+
+Expected Output:
+
+Print model summary showing the Embedding, LSTM, and Dense layers.
+
+Show test accuracy after evaluation.
+
+Your model should achieve reasonable accuracy (above ~60%) after a few epochs of training.

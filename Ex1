@@ -1,0 +1,25 @@
+1. Deep Learning vs. Traditional Machine Learning 
+
+Explain the differences between deep learning and traditional machine learning models. Use the hints below:
+
+Deep learning excels at handling unstructured data like images and text.
+
+- Deep Learning leverages layes of neural network to learn complex features fron raw data, relies less on maunal feature engineering.  In Computer Vision, CCN (  Convolutional Neural Network ) is use to help detect edges, textures, and patterns in images without explicit programming for these features. In Natural Language Processing, RNN (Recurrent Neural Networks) is able to process sequential data like text and time-series, understanding context and relationships within the data.
+
+
+Traditional ML techniques often require more manual data preprocessing and feature extraction.
+
+- Deep learning leverages artificial neural networks to learn features from a larger set of Data, avoid maunal involement of feature selection. Whereas Traditional machine learning rely on engineered features to guide the model's learning process, this requires  manual feature engineering to help in  identifying, extracting, and transforming the data into a suitable format for the model. Another difference is that ML technique can be effective with smaller datasets , whereas Deel Learning will required a larger datasets to be effective.  
+
+
+Mention the higher computational cost of deep learning models.
+
+- Deep learning requires a much higher computational cost compared to traditional Machine Learning. A few factors that lead to this :
+
+a> Higher Complexity on resources to run the models. Demanding compute, GPU, storage resources for training and inference use cases.
+
+b> Data Intensive due to the nature that Deel Learning is more effective with large data sets. This transalte to larger ( faster ) storage to house the data, and more intentive computaitonal resources ( GPU/CPU ) to work on these large data set.
+
+c> Specialized hardware is needed to speed up the peformance. First, during thee training, infrastructure needs to ensure shortest possible time needed to complete the task, and to remian highly resilient. Next, on the application, it needs to respond in real time. All these required dedicated hardware. general purpose computre resources are not sufficient.
+
+d> Scalability. Underlying resources need to be scalable to cope with larger data set and higher parameters parameters. For instance, when LLama-1  was first introduce till now, the model size has grown from 7 billion parameters to  405 parameters with LLama-3. These translate to growing demand on underlying storage and GPU resources. 
